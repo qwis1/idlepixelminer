@@ -1,0 +1,34 @@
+{
+  "name": "idle-pixel-miner",
+  "private": true,
+  "version": "0.1.0",
+  "description": "IDLE PIXEL MINER — idle mining game for Telegram Mini Apps",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "start": "tsx scripts/run-local.ts",
+    "run": "tsx scripts/run-local.ts",
+    "run:bot": "tsx scripts/run-local.ts --bot-only",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
